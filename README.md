@@ -31,4 +31,4 @@ The system runs entirely at the software level, without direct access to hardwar
 ## 🖥️ How to Run
 
 ```bash
-python wolfy.py
+python main.py
